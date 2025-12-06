@@ -1,0 +1,8 @@
+{
+  "name": "MediBot - Accessible Healthcare AI",
+  "description": "A safe, educational AI healthcare assistant for symptom checking, report summarization, and medical image analysis. Not a substitute for professional medical advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
